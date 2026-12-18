@@ -11,13 +11,13 @@ export const links = [
   {
     title: "GitHub",
     description: "Code and projects",
-    href: "https://github.com/your-username",
+    href: "https://github.com/enesi239",
     icon: "github",
   },
   {
     title: "LinkedIn",
     description: "Experience and contact",
-    href: "https://www.linkedin.com/in/your-username",
+    href: "https://www.linkedin.com/in/Fawwaz Abdullahi",
     icon: "linkedin",
   },
   {
